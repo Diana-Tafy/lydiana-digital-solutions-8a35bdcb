@@ -81,10 +81,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lydia Digital Solutions — Website Design in Pretoria" },
+      { title: "Lydiana Digital Solutions — Website Design in Pretoria" },
       { name: "description", content: "Professional, affordable websites for small businesses in Pretoria and Gauteng." },
-      { name: "author", content: "Lydia Digital Solutions" },
-      { property: "og:title", content: "Lydia Digital Solutions" },
+      { name: "author", content: "Lydiana Digital Solutions" },
+      { property: "og:title", content: "Lydiana Digital Solutions" },
       { property: "og:description", content: "Professional, affordable websites for small businesses in Pretoria and Gauteng." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

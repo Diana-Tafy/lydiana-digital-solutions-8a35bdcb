@@ -31,4 +31,4 @@ use the editor.
 
 ## Project rules
 - Site is a single page (src/routes/index.tsx) with hash-anchor sections, per the owner's request.
-- Contact details live only in src/lib/site-config.ts as marked placeholders; UI shows a placeholder state while empty — never fake real contact data.
+- Contact details live only in src/lib/site-config.ts as the owner's real details; contact form submits via mailto (no backend).

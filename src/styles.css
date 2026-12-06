@@ -182,6 +182,6 @@
   --demo-clean-soft: oklch(0.95 0.03 225);
   --demo-salon: oklch(0.55 0.1 15);
   --demo-salon-soft: oklch(0.95 0.025 30);
-  --demo-guest: oklch(0.45 0.06 140);
-  --demo-guest-soft: oklch(0.95 0.03 95);
+  --demo-guest: oklch(0.48 0.13 300);
+  --demo-guest-soft: oklch(0.95 0.025 300);
 }
