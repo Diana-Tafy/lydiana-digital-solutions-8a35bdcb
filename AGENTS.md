@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Site is a single page (src/routes/index.tsx) with hash-anchor sections, per the owner's request.
+- Contact details live only in src/lib/site-config.ts as marked placeholders; UI shows a placeholder state while empty — never fake real contact data.
